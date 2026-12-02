@@ -348,7 +348,7 @@
         </apparelTags>
         <weaponMoney>300~500</weaponMoney>
         <weaponTags>
-            <li>IncendiaryRanged</li>
+            <li>FCP_Flame_Weapon</li>
             <li>Gun</li>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Rifle</li>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_SMG</li>
@@ -436,6 +436,7 @@
         <backstoryFiltersOverride>
             <li>
                 <categories>
+                    <li>FCP_Backstory_Khan_Child</li>
                     <li>FCP_Backstory_Khan</li>
                     <li>FCP_Backstory_Wastelanders</li>
                 </categories>

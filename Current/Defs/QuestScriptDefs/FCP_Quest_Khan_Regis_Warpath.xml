@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_Khan_Regis_Warpath</defName>
+        <label>Regis's warpath</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>150</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>
