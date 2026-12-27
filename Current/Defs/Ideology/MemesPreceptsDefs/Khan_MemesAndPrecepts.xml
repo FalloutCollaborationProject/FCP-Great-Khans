@@ -107,6 +107,7 @@
         <defName>FCP_IdeoRole_Khan_Enforcer</defName>
         <label>Khan Enforcer</label>
         <description>Enforcers keep the tribe's peace and lean on anyone who owes the Khans a debt. Strength earns them the respect that keeps the tribe in line.</description>
+        <nameMaker>FCP_RoleNameMaker_KhanEnforcer</nameMaker>
         <iconPath>World_Icon/Great_Khan_Icon/FCP_GreatKhans_World_Icon</iconPath>
         <roleRequirements>
             <li Class="RoleRequirement_MinSkillAny">
@@ -133,5 +134,14 @@
         </roleEffects>
         <displayOrderInImpact>1</displayOrderInImpact>
     </PreceptDef>
+
+    <RulePackDef>
+        <defName>FCP_RoleNameMaker_KhanEnforcer</defName>
+        <rulePack>
+            <rulesStrings>
+                <li>r_roleName->Khan Enforcer</li>
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
 
 </Defs>
