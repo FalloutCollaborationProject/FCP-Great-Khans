@@ -193,8 +193,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_Caps</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>400~800</countRange>
             </li>
         </stockGenerators>
@@ -360,8 +359,7 @@
 
             <!--__ Currency __-->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>Silver</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>600~1200</countRange>
             </li>
         </stockGenerators>
